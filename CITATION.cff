@@ -1,8 +1,94 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-title: "Harbor: A framework for evaluating and optimizing agents and models in container environments"
-date-released: 2026-01-01
+message: "If you use ModularRSI in your research, please cite the paper below."
+title: "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement"
+type: software
 authors:
-  - name: "Harbor Framework Team"
-repository-code: https://github.com/harbor-framework/harbor
-url: https://harborframework.com/
+  - family-names: Wu
+    given-names: Siwei
+  - family-names: Ren
+    given-names: Jincheng
+  - family-names: Li
+    given-names: Yizhi
+  - family-names: Li
+    given-names: Haau-Sing
+  - family-names: Yang
+    given-names: Chengran
+  - family-names: Ma
+    given-names: Xudong
+  - family-names: Zhang
+    given-names: Yuxuan
+  - family-names: Gu
+    given-names: Weicheng
+  - family-names: Yang
+    given-names: Jian
+  - family-names: Batista-Navarro
+    given-names: Riza
+  - family-names: Zhang
+    given-names: Chuanyi
+  - family-names: Liu
+    given-names: Xianglong
+  - family-names: Zhou
+    given-names: Ming
+  - family-names: Dai
+    given-names: Bryan
+  - family-names: Lin
+    given-names: Chenghua
+repository-code: "https://github.com/IQuestLab/ModularRSI"
+url: "https://arxiv.org/abs/2609.14857"
+license:
+  - Apache-2.0
+  - CC-BY-NC-4.0
+preferred-citation:
+  type: article
+  title: "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement"
+  authors:
+    - family-names: Wu
+      given-names: Siwei
+    - family-names: Ren
+      given-names: Jincheng
+    - family-names: Li
+      given-names: Yizhi
+    - family-names: Li
+      given-names: Haau-Sing
+    - family-names: Yang
+      given-names: Chengran
+    - family-names: Ma
+      given-names: Xudong
+    - family-names: Zhang
+      given-names: Yuxuan
+    - family-names: Gu
+      given-names: Weicheng
+    - family-names: Yang
+      given-names: Jian
+    - family-names: Batista-Navarro
+      given-names: Riza
+    - family-names: Zhang
+      given-names: Chuanyi
+    - family-names: Liu
+      given-names: Xianglong
+    - family-names: Zhou
+      given-names: Ming
+    - family-names: Dai
+      given-names: Bryan
+    - family-names: Lin
+      given-names: Chenghua
+  year: 2026
+  month: 9
+  journal: "arXiv preprint arXiv:2609.14857"
+  doi: "10.48550/arXiv.2609.14857"
+  url: "https://arxiv.org/abs/2609.14857"
+  identifiers:
+    - type: doi
+      value: "10.48550/arXiv.2609.14857"
+      description: "arXiv preprint DOI"
+    - type: url
+      value: "https://arxiv.org/abs/2609.14857"
+      description: "arXiv preprint"
+references:
+  - type: software
+    title: "Harbor: A framework for evaluating and optimizing agents and models in container environments"
+    authors:
+      - name: "Harbor Framework Team"
+    repository-code: "https://github.com/harbor-framework/harbor"
+    url: "https://harborframework.com/"
+    date-released: "2026-01-01"
